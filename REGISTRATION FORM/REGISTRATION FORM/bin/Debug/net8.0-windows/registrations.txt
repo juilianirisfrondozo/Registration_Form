@@ -1,0 +1,80 @@
+📌 Please confirm your registration details:
+
+Student No.: 24-00627
+First Name: Juilian iRIS
+Last Name: fRONDOZO
+Email: DAJSDJASJDJ@gmail.com
+Course/Program: College of Computer Studies
+Year Level: 2nd Year
+Section: D
+Phone No.: (099) 999-9999
+Gender: Female
+Address: ahjsjahsbhabshabhsbah
+Registration Date: October 03, 2025
+Library Account Category: Student
+Library PIN: L-24-00627
+-----------------
+📌 Please confirm your registration details:
+
+Student No.: 12-31231
+First Name: Aaron
+Last Name: Cayabyab
+Email: aaron@gmail.com
+Course/Program: College of Computer Studies
+Year Level: 2nd Year
+Section: 2D
+Phone No.: (123) 213-1231
+Gender: Male
+Address: pasig pinagbuhatan
+Registration Date: October 03, 2025
+Library Account Category: Student
+Library PIN: L-12-31231
+-----------------
+📌 Please confirm your registration details:
+
+Student No.: 24-00627
+First Name: Juris
+Last Name: Frondozo
+Email: juilianiris@gmail.com
+Course/Program: College of Computer Studies
+Year Level: 2nd Year
+Section: 2D
+Phone No.: (999) 999-9999
+Gender: Female
+Address: pasig
+Registration Date: October 03, 2025
+Library Account Category: Student
+Library PIN: L-24-00627
+-----------------
+📌 Please confirm your registration details:
+
+Student No.: 24-00627
+First Name: juilianiris
+Last Name: frondozo
+Email: juilianiris@gmail.com
+Course/Program: College of Computer Studies
+Year Level: 2nd Year
+Section: 2D
+Phone No.: (999) 999-9999
+Gender: Female
+Address: pasig city
+Registration Date: October 03, 2025
+Library Account Category: Student
+Library PIN: L-24-00627
+-----------------
+📌 Please confirm your registration details:
+
+Student No.: 24-00627
+First Name: juilianiris
+Last Name: frondozo
+Email: juilianiris@gmail.com
+Course/Program: College of Computer Studies
+Year Level: 2nd Year
+Section: 2D
+Phone No.: (999) 999-9999
+Gender: Female
+Address: pasig city
+Registration Date: October 03, 2025
+Library Account Category: Student
+Library PIN: L-24-00627
+-----------------
